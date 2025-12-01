@@ -1,0 +1,20 @@
+{
+  "pairs": {
+    "BTC_USD": {
+      "rate": 85317,
+      "updated_at": "2025-12-01T20:39:01.491686Z",
+      "source": "CoinGecko"
+    },
+    "ETH_USD": {
+      "rate": 2748.47,
+      "updated_at": "2025-12-01T20:39:01.491686Z",
+      "source": "CoinGecko"
+    },
+    "SOL_USD": {
+      "rate": 124.41,
+      "updated_at": "2025-12-01T20:39:01.491686Z",
+      "source": "CoinGecko"
+    }
+  },
+  "last_refresh": "2025-12-01T20:39:02.110898Z"
+}
